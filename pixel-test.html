@@ -20,8 +20,13 @@ src="https://www.facebook.com/tr?id=1012822031241643&ev=PageView&noscript=1"
 /></noscript>
 </head>
 <body>
-<h1>Pixel Test Page</h1>
-<p>If you can see this, the page loaded. Check Test Events now.</p>
+<h1 id="status">Pixel Test Page - JS NOT RUNNING YET</h1>
+<p>If the heading above changed to say "JS IS WORKING", JavaScript runs fine. Check Test Events now.</p>
 <a href="https://wa.link/bheoph" onclick="fbq('track', 'Lead');">Click Me - Test Lead Event</a>
+<script>
+document.getElementById('status').innerText = 'JS IS WORKING - Pixel ID: 1012822031241643';
+alert('JavaScript is running on this page!');
+</script>
+
 </body>
 </html>
